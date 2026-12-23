@@ -1,7 +1,7 @@
 <h1 align="center">NekDev</h1>
 
 <p align="center">
-  <strong>17-year-old Developer · Discord Bot Developer · Web Developer · Greece 🇬🇷</strong>
+  <strong>18-year-old Developer · Discord Bot Developer · Web Developer · Greece 🇬🇷</strong>
 </p>
 <p align="center">
   <a href="https://www.neks.dev/">
@@ -20,7 +20,7 @@
 
 ## About Me
 
-I'm **NekDev**, a 17-year-old developer from Greece. I build Discord bots, modern web applications, and useful digital tools.
+I'm **NekDev**, a 18-year-old developer from Greece. I build Discord bots, modern web applications, and useful digital tools.
 
 - Founder of RoFund — marketplace connecting Roblox game devs with investors
 - Founder of TopSpin, a competitive tennis platform
